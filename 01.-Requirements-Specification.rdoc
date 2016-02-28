@@ -1,0 +1,47 @@
+== SWE 573 – Automation for a Food Coop at Bogazici University
+=== Purpose of the Project
+The purpose of this project is designing a website for the food cooperative at Bogazici University. The following part defines the requirements of the project. A score of 10 to 50 are given to requirements depending on their importance to the system (50 is highest, 10 is lowest).
+=== Requirements
+The system shall have 5 types of users;
+* Admins
+* Seller Members
+* Stocker Members
+* Normal Members
+* Non-Members
+=== Authorized Member Roles
+1. Admins shall be able to assign new members and new roles to members. (40)
+2. Admins shall be able to add products, add producers, get reports in html, set prices. (50)
+3. All members shall be able to create events. (20)
+4. All members shall get a (parametric) discount. (10)
+5. Stocker members shall be able to manage stocks. (40)
+6. Seller members shall be able to sell items. (50)
+7. The members shall be able to volunteer for the needed work. (20)
+8. A member shall be able to go to system and see what volunteer work is needed. (30)
+9. Members shall be able to see the products that they bought. (20)
+10. Members shall be able to see announcements: such as: “Fresh Eggs from Gebze arrived. Come and get them before they are all gone.” (20)
+11. Members shall be able to set their specified info visibility as public, other members or nobody. (10)
+12. Members shall be able to rate item quality on a 5-star scale if they bought the product. (10)
+13. Anybody with a name and e-mail shall be able to comment on the products with experiences, recipes, etc. (20)
+==Functional Requirements
+1. The products (mostly food but also clothing and cosmetics etc.) of the cooperative shall be listed in the website. (50)
+2. Each product shall have a corresponding photo and a description that gives information about the product, its size, its price, category, and producer. (50)
+3. Different types of products shall have different types of attributes (weight, size or quantity). (40)
+4. The products on the website shall be listed by categories for different types of products. (40)
+5. Products shall also have information about how it was produced, such as organic, free range, etc. (30)
+6. The website shall also have a search function for products and producers. (30)
+7. Milk shall have a (not-online) pre-payment system. (10)
+8. Producers shall have profiles (They may be individuals or groups such as other cooperatives). (20)
+9. There shall be an authentication system. (40)
+10. The system shall be able to announce the work that needs to be done. (20)
+11. Each shopping session shall consist of a list of products. (20)
+12. There shall be a register to sell products. (40)
+13. The register shall provide the information about the product and its quantity in order for the price to be calculated. (30)
+14. There shall be a trigger to alert specified members when a stock is (parametric) low. (20)
+15. There shall be a trigger to alert members when volunteering is needed. (30)
+16. The system shall track the stocks and sales. (30)
+17. A reporting system which is available to members shall be able to show graphs associated with sales and products over a user defined time range. (20)
+18. There shall be an “About us” page to describe the cooperative. (10)
+== Non-functional Requirements
+1. Tomcat, Java, and MySQL tools shall be used. (50)
+2. Libraries and tools that is used shall be open source with appropriate licenses. (50)
+3. The system should be responsive. (40)
