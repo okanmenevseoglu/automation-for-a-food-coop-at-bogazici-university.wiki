@@ -1,3 +1,4 @@
-Welcome to swe573 wiki!
+Welcome to Automation for a Food Coop at Bogazici University wiki!
 
-The project that we are going to develop in this course has the title of "Automation for a Food Coop at Bogazici University". It will be a web project.
+The project is a web based automation system for a food coop at Boğaziçi University. It is completed and deployed on an Amazon Server.
+You can reach the necessary design information from the right menu.
